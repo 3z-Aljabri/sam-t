@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>سَمْت – أدب التعامل بالسنة</title>
+<meta name="claude:search" content="سَمْت: تطبيق بالعربية لآداب التعامل مع الناس: شاشة رئيسية بأدب اليوم، ومكتبة أحاديث، ومفضلة، وتقدّم، ولعبة تفاعلية بسيطة لتدريب المستخدم على آداب التعامل مع الناس. يتوقف الزمن في موقف واقعي (بيت، جامعة، جيران، أقارب) فيختار المستخدم ردة فعله، ثم يرى تغذية راجعة مع حديث صحيح. فيها عدّاد للرصيد وآخر لصحة العلاقات. نموذج تجريبي لمشروع جامعي.">
+<style>
+:root{--bg:#f6f3ec;--card:#fff;--ink:#1d2a26;--mute:#5f6d67;--pri:#1f6b57;--pri-ink:#fff;--line:#ddd6c6;--good:#1f7a4d;--warn:#a8741a;--bad:#b23a3a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121a17;--card:#1a2420;--ink:#e8efeb;--mute:#9db0a8;--pri:#4fb597;--pri-ink:#0d1512;--line:#2d3b35;--good:#59c58b;--warn:#e0a94a;--bad:#e27a7a}}
+:root[data-theme="dark"]{--bg:#121a17;--card:#1a2420;--ink:#e8efeb;--mute:#9db0a8;--pri:#4fb597;--pri-ink:#0d1512;--line:#2d3b35;--good:#59c58b;--warn:#e0a94a;--bad:#e27a7a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;line-height:1.8;font-size:17px}
+.wrap{max-width:640px;margin:0 auto;padding:16px}
+h1{font-size:26px;margin:8px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:12px 0}
+.bar{display:flex;gap:10px;position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+.stat{flex:1;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 12px;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+.meter{height:6px;background:var(--line);border-radius:4px;margin-top:2px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--pri);transition:width .4s}
+.chip{display:inline-block;font-size:14px;border:1px solid var(--line);border-radius:20px;padding:0 12px;color:var(--mute);margin-inline-end:6px}
+.pause{background:var(--pri);color:var(--pri-ink);border-radius:10px;padding:4px 14px;font-weight:700;display:inline-block;margin:6px 0}
+button{font:inherit;cursor:pointer}
+.opt{display:block;width:100%;text-align:start;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0}
+.opt:hover,.opt:focus-visible{border-color:var(--pri)}
+.btn{background:var(--pri);color:var(--pri-ink);border:0;border-radius:12px;padding:10px 22px;font-weight:700;margin-top:8px}
+.good{color:var(--good)}.mid{color:var(--warn)}.bad{color:var(--bad)}
+.hadith{border-inline-start:4px solid var(--pri);padding:4px 12px;margin:10px 0;background:color-mix(in srgb,var(--pri) 8%,transparent);border-radius:6px}
+.small{font-size:14px;color:var(--mute)}
+.delta{font-weight:700;margin:6px 0}
+ul{padding-inline-start:20px}
+.hero{margin:-16px -16px 12px;padding:18px 20px 16px;color:#fff;border-radius:0 0 24px 24px;background:radial-gradient(1.5px 1.5px at 20% 30%,#fffa,transparent),radial-gradient(1px 1px at 70% 20%,#fffa,transparent),radial-gradient(1.5px 1.5px at 85% 65%,#fff8,transparent),linear-gradient(#141a4a,#0a0d22)}.hero h2{font-size:38px;margin:0}.dates{display:flex;justify-content:space-between;font-size:17px;margin-top:8px;color:#dfe3fa}.pill{display:block;width:100%;text-align:start;background:#1c2140;color:#fff;border:1px solid #ffffff22;border-radius:20px;padding:12px 16px;margin:10px 0}.pill .s{color:#aab2d6;font-size:14px}.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{background:#20242f;color:#fff;border:1px solid #ffffff1a;border-radius:20px;padding:12px;display:flex;align-items:center;gap:10px;font-weight:700}.ic{width:42px;height:42px;border-radius:50%;background:#ffffff1a;display:grid;place-items:center;font-size:20px}.back{background:none;border:0;color:var(--pri);font-weight:700;padding:4px 0}.fav{float:left;background:none;border:0;font-size:24px;color:var(--warn)}
+.brand{font-size:22px;font-weight:700;color:#e8d9a8;margin-bottom:4px}.brand span{font-size:14px;color:#aab2d6;font-weight:400}
+.back{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(#1c2140,#141a4a);color:#fff;border:1px solid #ffffff22;border-radius:20px;padding:6px 16px 6px 12px;margin-bottom:10px;font-weight:700;font-size:16px;box-shadow:0 2px 8px #0003}.back .bi{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#e8d9a8;color:#141a4a;font-size:22px;line-height:1;padding-bottom:3px}.back:active{transform:scale(.97)}.back[hidden]{display:none}
+
+:root{--bg:#e9e4da;--card:#f4f0e8;--ink:#1c1b19;--mute:#6b665c;--pri:#1c1b19;--pri-ink:#f4f0e8;--line:#d2cabb;--good:#3d6b45;--warn:#9a6a1f;--bad:#a23b32}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#181715;--card:#22211e;--ink:#ece6d8;--mute:#a39c8d;--pri:#d9c9a0;--pri-ink:#181715;--line:#38352f;--good:#7bc08a;--warn:#e0b25a;--bad:#e58a80}:root:not([data-theme="light"]) .logo{filter:invert(1);mix-blend-mode:screen}}
+:root[data-theme="dark"]{--bg:#181715;--card:#22211e;--ink:#ece6d8;--mute:#a39c8d;--pri:#d9c9a0;--pri-ink:#181715;--line:#38352f;--good:#7bc08a;--warn:#e0b25a;--bad:#e58a80}
+:root[data-theme="dark"] .logo{filter:invert(1);mix-blend-mode:screen}
+h1,h2,h3,.brand{font-family:Amiri,"Noto Naskh Arabic","Traditional Arabic",serif}
+.hero{position:relative;background:var(--card);color:var(--ink);border-bottom:1px solid var(--line);border-radius:0 0 28px 28px}
+.hero .s{color:var(--mute)!important}.dates{color:var(--mute)}.brand{color:var(--ink);font-size:30px}.brand span{color:var(--mute);font-family:inherit}
+.logo{position:absolute;left:14px;top:10px;height:84px;width:auto;mix-blend-mode:multiply}
+.pill{background:var(--card);color:var(--ink);border:1px solid var(--line)}.pill .s{color:var(--mute)}
+.tile{background:var(--card);color:var(--ink);border:1px solid var(--line)}.ic{background:var(--bg);border:1px solid var(--line)}
+.back{background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:none}.back .bi{background:var(--pri);color:var(--pri-ink)}
+.card,.stat,.opt{background:var(--card)}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet"></head>
+<body>
+<div class="wrap"><button class="back" id="back" onclick="go('home')" hidden><span class="bi">›</span>الرئيسية</button><div id="app"></div></div>
+<script>
+var S=[
+{place:"في البيت",trait:"طبع الطفل: عفوي كثير الحركة",
+text:"عدتَ منهكًا من الجامعة، وانشغلتَ بإنجاز مهمة مهمة على جوالك. دخل أخوك الصغير يركض فاصطدم بالطاولة وسقط جهازك اللوحي فتحطمت شاشته. نظر إليك خائفًا.",
+h:{t:"«إن الرفق لا يكون في شيء إلا زانه، ولا يُنزع من شيء إلا شانه»",s:"رواه مسلم"},
+o:[
+{t:"أصرخ عليه وأمنعه من ألعابه أسبوعًا",k:"bad",f:"الصراخ يزرع الخوف ولا يعلّم الحرص، وقد يتعلم الطفل إخفاء أخطائه مستقبلًا. هذا الأسلوب يهدم الثقة سريعًا."},
+{t:"آخذ نفَسًا، أطمئن عليه أولًا ثم أخبره بهدوء أن الركض داخل البيت يسبب أضرارًا",k:"best",f:"بدأت بسلامته ثم وجّهته برفق، وهكذا يتعلم دون أن ينكسر. الرفق غالبًا هو الأنسب مع الأطفال، وهذا لا يمنع وضع حدّ واضح بعد ذلك."},
+{t:"أسكت وأنصرف دون كلام وأتركه يفهم وحده",k:"mid",f:"ضبطتَ انفعالك وهذا حسن، لكن الصمت قد يفسّره الطفل غضبًا مكتومًا. يحتاج إلى كلمة توضح له الخطأ والصواب."}]},
+{place:"في الجامعة",trait:"طبع الزميل: حاد سريع الانفعال تحت الضغط",
+text:"في مشروع جماعي، قال زميلك أمام الفريق بنبرة عالية: «أنتم لم تنجزوا شيئًا!» وأنت قد تعبتَ فعلًا في الجزء المطلوب منك.",
+h:{t:"«ليس الشديد بالصرعة، إنما الشديد الذي يملك نفسه عند الغضب»",s:"متفق عليه"},
+o:[
+{t:"أرد عليه بنبرة أعلى وأذكّره بأخطائه",k:"bad",f:"الرد بالمثل يشعل الموقف أمام الفريق ويضيع الهدف. الغضب يعدي، والحديث يجعل الغلبة لمن يملك نفسه."},
+{t:"أنتظر لحظة ثم أقول بهدوء: «أفهم أن الوقت ضاغط، دعنا نراجع ما أُنجز نقطة نقطة»",k:"best",f:"فصلتَ بين الشخص والمشكلة وحوّلت الاندفاع إلى حوار. الشخص الحاد تحت الضغط غالبًا يهدأ حين يُسمَع، دون أن نحكم عليه بأنه هكذا دائمًا."},
+{t:"أنسحب من النقاش وأخبر الدكتور لاحقًا",k:"mid",f:"تجنبتَ الشجار، لكن تصعيد الأمر قبل محاولة الحوار قد يضيّع فرصة الإصلاح. يحسن أن تحاول الحديث المباشر أولًا."}]},
+{place:"مع الجيران",trait:"طبع الجار: لا يشعر بإزعاجه للآخرين",
+text:"جارك يقيم تجمعًا بعد منتصف الليل والصوت يصل إلى غرفتك، وعندك اختبار صباح الغد.",
+h:{t:"«من كان يؤمن بالله واليوم الآخر فليُكرم جاره»",s:"متفق عليه"},
+o:[
+{t:"أكتب في مجموعة الحي رسالة غاضبة تشير إلى بيته",k:"bad",f:"التشهير العلني يجرح الجار ويفسد العلاقة، وقد لا يعلم أصلًا أن صوته مزعج. الإكرام يقتضي النصيحة الخاصة."},
+{t:"أزوره في وقت مناسب بوجه بشوش وأخبره بلطف أن الصوت يزعجني ليلًا",k:"best",f:"نصحتَه بأدب وفي الخفاء، وأعطيته فرصة للتصحيح. هذا الأسلوب غالبًا يحفظ الجوار ويحل المشكلة."},
+{t:"أتحمل في صمت وأضع سدادات الأذن كل مرة",k:"mid",f:"صبرٌ جميل، لكن المشكلة ستتكرر وقد تتراكم في نفسك. الصبر لا يمنع من البيان الهادئ."}]},
+{place:"عند الأقارب",trait:"طبع القريب: فضولي يسأل بحسن نية",
+text:"في تجمع عائلي سألك أحد أقاربك أمام الجميع: «كم معدلك؟ ولماذا لم تتوظف بعد؟»، وشعرتَ بالحرج.",
+h:{t:"«الكلمة الطيبة صدقة»",s:"متفق عليه"},
+o:[
+{t:"أقول بحدة: «هذا ليس من شأنك!»",k:"bad",f:"الرد الجارح يكسر خاطره ويفسد المجلس، وقد كان سؤاله من باب الاهتمام. الكلمة القاسية لا تُسترد."},
+{t:"أبتسم وأجيب بإيجاز لطيف ثم أنقل الحديث لموضوع آخر",k:"best",f:"حفظت كرامتك وكرامته معًا، وأوقفت السؤال دون جرح. حسن الظن بالسائل مع وضع الحد بلطف أسلوب راقٍ."},
+{t:"أصمت وأبتعد إلى مكان آخر في المجلس",k:"mid",f:"تجنبتَ الإساءة، لكن الانسحاب قد يُفهم ضيقًا منه أو تكبرًا. جواب لطيف مختصر أسلم."}]}
+];
+var D={best:{m:20,r:10,c:"good",l:"اختيار موفّق"},mid:{m:5,r:0,c:"mid",l:"جيد لكنه ناقص"},bad:{m:-15,r:-20,c:"bad",l:"اختيار يحتاج مراجعة"}};
+var i=0,money=100,rel=100,picks=[],app=document.getElementById("app");
+function sh(a){a=a.slice();for(var j=a.length-1;j>0;j--){var k=Math.floor(Math.random()*(j+1));var t=a[j];a[j]=a[k];a[k]=t}return a}
+function clamp(v){return Math.max(0,Math.min(100,v))}
+function bar(){return '<div class="bar"><div class="stat"><span>💰 الرصيد</span><span>'+money+'</span></div><div class="stat"><span>❤️ العلاقات</span><div style="flex:1;margin-inline-start:8px"><div class="small" style="text-align:end">'+rel+'%</div><div class="meter"><i style="width:'+rel+'%"></i></div></div></div></div>'}
+function startGame(){i=0;money=100;rel=100;picks=[];
+app.innerHTML='<h1>⏸️ لحظة توقف</h1><div class="card"><p>لعبة قصيرة تدرّبك على آداب التعامل مع الناس. في كل موقف يتوقف الزمن قبل ردة فعلك، فتختار ما تفعل.</p><ul><li>الاختيار الموفّق يزيد رصيدك ويحفظ علاقاتك.</li><li>الاختيار الخاطئ يخسّرك رصيدًا ويضعف علاقاتك.</li><li>بعد كل اختيار ستعرف السبب والحديث المرتبط.</li></ul><p class="small">الأنسب في كل موقف «غالبًا» مرتبط بطبع الشخص وظرف الموقف، وليس حكمًا ثابتًا على الناس.</p><button class="btn" onclick="show()">ابدأ</button></div>'}
+function show(){var s=S[i];var o=sh(s.o);
+app.innerHTML=bar()+'<div class="card"><span class="chip">'+s.place+' ('+(i+1)+'/'+S.length+')</span><span class="chip">'+s.trait+'</span><p>'+s.text+'</p><div class="pause">⏸️ توقف الزمن – ماذا ستفعل؟</div><div id="opts"></div></div>';
+var box=document.getElementById("opts");
+o.forEach(function(x){var b=document.createElement("button");b.className="opt";b.textContent=x.t;b.onclick=function(){pick(x)};box.appendChild(b)})}
+function pick(x){var d=D[x.k],s=S[i];money+=d.m;rel=clamp(rel+d.r);picks.push(s.h);
+var dl=(d.m>=0?"+":"")+d.m+" رصيد، "+(d.r>=0?"+":"")+d.r+" علاقات";
+app.innerHTML=bar()+'<div class="card"><h3 class="'+d.c+'">'+d.l+'</h3><div class="delta">'+dl+'</div><p>'+x.f+'</p><div class="hadith"><div>'+s.h.t+'</div><div class="small">'+s.h.s+'</div></div><button class="btn" onclick="next()">'+(i<S.length-1?"الموقف التالي":"عرض النتيجة")+'</button></div>'}
+function next(){i++;if(i<S.length)show();else end()}
+function end(){saveP(rel);var msg=rel>=80?"أحسنت، تعاملك يتسم بالرفق وضبط النفس.":rel>=50?"بداية جيدة، وراجع الأحاديث التالية لتقوّي أسلوبك.":"لا بأس، التعامل مهارة تُكتسب بالتدريب. أعد المحاولة وانتبه لتفسير كل موقف.";
+app.innerHTML=bar()+'<div class="card"><h2>النتيجة</h2><p>الرصيد: <b>'+money+'</b> – صحة العلاقات: <b>'+rel+'%</b></p><p>'+msg+'</p><h3>أحاديث هذه الجولة</h3><ul>'+picks.map(function(h){return'<li>'+h.t+' <span class="small">('+h.s+')</span></li>'}).join("")+'</ul><button class="btn" onclick="startGame()">إعادة اللعب</button></div><p class="small">نموذج تجريبي: نصوص الأحاديث وتخريجها تحتاج مراجعة نهائية من المدرس أو مرجع موثوق قبل التسليم.</p>'}
+var H=[
+{t:"«إن الرفق لا يكون في شيء إلا زانه، ولا يُنزع من شيء إلا شانه»",s:"رواه مسلم",c:"البيت",a:"الرفق مع الأهل والصغار"},
+{t:"«لا تغضب»",s:"رواه البخاري",c:"البيت",a:"ترك الغضب"},
+{t:"«ليس الشديد بالصرعة، إنما الشديد الذي يملك نفسه عند الغضب»",s:"متفق عليه",c:"الجامعة",a:"ضبط الانفعال"},
+{t:"«المسلم من سلم المسلمون من لسانه ويده»",s:"متفق عليه",c:"الجامعة",a:"كف الأذى"},
+{t:"«من كان يؤمن بالله واليوم الآخر فليُكرم جاره»",s:"متفق عليه",c:"الجيران",a:"إكرام الجار"},
+{t:"«الكلمة الطيبة صدقة»",s:"متفق عليه",c:"الأقارب",a:"الكلام الطيب"},
+{t:"«من كان يؤمن بالله واليوم الآخر فليقل خيرًا أو ليصمت»",s:"متفق عليه",c:"الأقارب",a:"ضبط اللسان"},
+{t:"«لا تحقرنّ من المعروف شيئًا ولو أن تلقى أخاك بوجه طلق»",s:"رواه مسلم",c:"عام",a:"البشاشة عند اللقاء"},
+{t:"«إن من خياركم أحسنكم أخلاقًا»",s:"متفق عليه",c:"عام",a:"حسن الخلق"},
+{t:"«المؤمن للمؤمن كالبنيان يشدّ بعضه بعضًا»",s:"متفق عليه",c:"عام",a:"التعاون والتكاتف"},
+{t:"«لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه»",s:"متفق عليه",c:"عام",a:"أن تحب للناس ما تحب لنفسك"},
+{t:"«إياكم والظن، فإن الظن أكذب الحديث»",s:"متفق عليه",c:"الجامعة",a:"حسن الظن بالآخرين"},
+{t:"«إن الله يحب الرفق في الأمر كله»",s:"متفق عليه",c:"البيت",a:"الرفق في كل أمر"},
+{t:"«من لا يرحم لا يُرحم»",s:"متفق عليه",c:"البيت",a:"الرحمة بالصغار"},
+{t:"«ليس منا من لم يرحم صغيرنا ويوقّر كبيرنا»",s:"رواه الترمذي وصححه الألباني",c:"البيت",a:"رحمة الصغير وتوقير الكبير"},
+{t:"«الراحمون يرحمهم الرحمن»",s:"رواه أبو داود والترمذي وصححه الألباني",c:"البيت",a:"الرحمة سبب الرحمة"},
+{t:"«أكمل المؤمنين إيمانًا أحسنهم خلقًا»",s:"رواه أبو داود والترمذي وصححه الألباني",c:"عام",a:"الخلق الحسن من كمال الإيمان"},
+{t:"«ما من شيء أثقل في ميزان المؤمن يوم القيامة من خلق حسن»",s:"رواه أبو داود والترمذي وصححه الألباني",c:"عام",a:"ثقل الخلق الحسن في الميزان"},
+{t:"«تبسّمك في وجه أخيك لك صدقة»",s:"رواه الترمذي وصححه الألباني",c:"الجامعة",a:"البشاشة صدقة"},
+{t:"«ليس المؤمن بالطعّان ولا اللعّان ولا الفاحش ولا البذيء»",s:"رواه الترمذي وصححه الألباني",c:"الجامعة",a:"نظافة اللسان"},
+{t:"«المؤمن الذي يخالط الناس ويصبر على أذاهم أعظم أجرًا من الذي لا يخالطهم ولا يصبر على أذاهم»",s:"رواه ابن ماجه وصححه الألباني",c:"الجامعة",a:"الخلطة مع الصبر"},
+{t:"«من لا يشكر الناس لا يشكر الله»",s:"رواه أبو داود والترمذي وصححه الألباني",c:"عام",a:"شكر من أحسن إليك"},
+{t:"«إذا كنتم ثلاثة فلا يتناجى اثنان دون الثالث»",s:"متفق عليه",c:"الجامعة",a:"أدب المجالس"},
+{t:"«أفشوا السلام بينكم»",s:"رواه مسلم",c:"عام",a:"إفشاء السلام"},
+{t:"«الدين النصيحة»",s:"رواه مسلم",c:"عام",a:"النصيحة بالحسنى"},
+{t:"«ما زال جبريل يوصيني بالجار حتى ظننت أنه سيورّثه»",s:"متفق عليه",c:"الجيران",a:"الوصية بالجار"},
+{t:"«إذا طبخت مرقة فأكثر ماءها وتعاهد جيرانك»",s:"رواه مسلم",c:"الجيران",a:"تفقّد الجيران بالهدية"},
+{t:"«من أحب أن يُبسط له في رزقه ويُنسأ له في أثره فليصل رحمه»",s:"متفق عليه",c:"الأقارب",a:"صلة الرحم"},
+{t:"«ليس الواصل بالمكافئ، ولكن الواصل الذي إذا قُطعت رحمه وصلها»",s:"رواه البخاري",c:"الأقارب",a:"وصل من قطعك"}
+];
+function ld(){try{return JSON.parse(localStorage.getItem("ge")||"{}")}catch(e){return{}}}
+function sv(o){try{localStorage.setItem("ge",JSON.stringify(o))}catch(e){}}
+var P=ld();P.f=P.f||[];P.g=P.g||0;P.b=P.b||0;
+function saveP(r){P.g++;P.b=Math.max(P.b,r);sv(P)}
+function dt(l,o){try{return new Date().toLocaleDateString(l,o)}catch(e){return""}}
+var view="home",arg="";
+function card(h,i){return '<div class="card"><button class="fav" onclick="tf('+i+')">'+(P.f.indexOf(i)>-1?"★":"☆")+'</button><div class="hadith"><div>'+h.t+'</div><div class="small">'+h.s+'</div></div><span class="chip">'+h.c+'</span><span class="small">'+h.a+'</span></div>'}
+function tf(i){var k=P.f.indexOf(i);if(k>-1)P.f.splice(k,1);else P.f.push(i);sv(P);go(view,arg)}
+function list(fn){var r="";H.forEach(function(h,i){if(fn(h,i))r+=card(h,i)});return r||'<p class="small">لا شيء هنا بعد. اضغط ☆ على أي حديث في المكتبة لإضافته.</p>'}
+function home(){var d=H[Math.floor(Date.now()/864e5)%H.length];
+var T=[["⏸️","لحظة توقف","game",""],["📖","المكتبة","lib",""],["♥","المفضلة","fav",""],["📊","تقدمي","prog",""],["🏠","البيت","ctx","البيت"],["🎓","الجامعة","ctx","الجامعة"],["🏘️","الجيران","ctx","الجيران"],["👨‍👩‍👧","الأقارب","ctx","الأقارب"]];
+var o=dt("ar-SA-u-ca-islamic-umalqura",{day:"numeric",month:"long",year:"numeric"}),g=dt("ar-u-ca-gregory",{day:"numeric",month:"long",year:"numeric"});
+app.innerHTML='<div class="hero"><img class="logo" alt="" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/wAALCAEEAM4BAREA/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/9oACAEBAAA/APWqKSlopKWkopaKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKQmiloooooopBS0UlLRRRRSVxXjTxBeaTqEIiP7iLbK6hcEjv9a6+yuYry1iuYGBjlUMCPep6KKKRiACScADJNY2oeIrS2EiQt5soHybRkE8f4/oaoJ4pEIj+0qdoB3kjBY56+wHP5Vu6TfLqVhHdohVJM7Qe4z1q3QOlLRRRRRRRRRRRRSV5/wDENf8AT0Y7kPlgbgeGHof8/wD17nwu1E3OjTWUjEyWcpQZ7p1U/kR+VdrRRUc0qQRtLK21F6k1yet6+80BjhVvLlyoCfxjOOv4H864y8vord5WEjgeYUQJ1PJCkn35NbXhPQpNfUXl/uGmZGxMn/SMHpn+5xz69OlejoqoioihUUAKoGAAOgpeg4GfagUtFFFFIKWiiikoo70tcT8RIlZYcFQWQg/L78Z7H8emOCK4LwNqb6H4ziRyFivIzEwbIG4cr9DndwfzPWuqt/Fd9s1O7M0jFHhSCP8Ah3O5+UD0wtdvo+oG9hVZzGLkRJIyoeNrDINaJIAJJwByT7VxWra491diFeIMHjPopYH8xXP3upLaRQwxYZ9rHntzuP8AOsvwZoU/i69imnJj0m2cvMy/K0744UEdOpz7fUV7PFGkMSRRIqRooVVUYCgcACn0UUUUUUUUUVQ1iXUIrUHSreOe4LAbZGCqB6k1zF5eeMYo/M/s+U4ILLA0bkjuBzn+dZJ8TalBcNBPcyo4O9EuIzGx9sMBn/IrWtPFN0Glhfazj54ywySPT37j8q2bTxLbSwCSdSnrjn/9VbMM0c8YkhdXQ9CtYnjO1E+jvIIy7RfNlRyB3/zkV4trm2KWO4U5eGQMjKOh6/49fXvWzZyi4KQjMdtM4uuOowCvl/8AASTj2I9K6/w5fE+JY+gEuUxnAVQMAY/BR+Bro/Fd75FrFaxtiW4kC8dh1/UAivPJ7oqkO08u5UH3ZTWPp2lzeKtbj0+xZkhUE3c45EanGV9+gH1OPWvbtM0+20uxhsrGJYoIlwqj+Z9/erVFJS0UUUUUUUUmap3mqWNmrG4uY1wcEA5IP0FYmr+KtGMJgkh+3Bh80JQHj6H88Vy9zZ6HdeTJpM9xYtksg3CWNCR0KHnafY9vWsnzb7S3mTUvLe0l6XFuSUU+pB5U5wR2rQ0TxNcwQsY5lznDBVyoYe3YZ57jFd5ouvQamgSTajsPl54f1ryz4i2MVpqMyxEvDGwJ4BaMHnBPdT23fnWP4YvI1s5hAf3lnLlU24LIw5HPfjp612vh2RI9btbttxjI81mJ4VNrFf5k/lRdax/aN415KcxpKrBc52YZ8fXqv51zM4u9SvYLLR42knmOfl58tSSMn0NeteEvDtt4a0iOzgAaU/NNLjmRv8B0FbZ5GKKM0tFFFFJS0Ulcrq3jW0gmkttO2XFwuRy3y59MZya5+W48VaqFuIba9ZHOGgeLYhGOoJ24/XOelMXwr4hmUOLaOAkcpJcKce3Gcj27dvSof+EJ8RLO0ojt8E5CG4DY+nA6/oeRUN3oeswRyefpNyACSrxhZNpPUjaTkHup+o969rqG4tbzSFblDgEggnPsf19/frUuLaGKeSdf9FGSZdqZQ8fe2fTrjB7+tTQSXWh3UH2to0SSTdbyxHdG4PPDeo/unBrQ1ySHVbZbpVDPDhJcNjbySpB689PxANczoWlvBq135YGyeLav3VIdTkKRnBJGfY+xxV/zrhLR4reN8xTiOQspBAIyo59ATx7CmpcLY6bKzskjyBSqlhknHPH0x+daHgHUV8P6U93dWjSXlyN2C2PLQ/dH1J/THrW0/jO+mTz0lijhXOCq8NjIJyfcH8veq1p4zv1jxE815K78Iqbhj0XoSc9+wyfardlN491J1l+zm0j25TzWWMbs9wckgDsQM967DRP7YEbJrMdsGUDbJDIW3euflGO1alFFJRRS0lQ3VrFdx+VOpaPOSuSAfrjqKW2tLe0TZawRQr6RoFH6VKaKKKr3tjaX8fl3ttDcL6SIGx9M9K5LWfBB/wBdosxDD/l3uHJU/wC63JH0ORXH4e3iudI1qxk8lCGaGQZ47Yb1AzgjtWLJO3h7VpYL+QTW1yqm2kA4aMnaQe2V6fhmtNLeWfVLKwWRBHdTLGrsPukg8Z+o/WnHwrLe3p0wSy/amllYy+dtSIR44HXjDDt3rLFlYQ7PObzIwGPmBdu+JSfnIHUsRhf9kE9+H28mpawm3S7UtNK24EpjBIwMfQY/Ku50L4dKFSXW7guwUAQxHAUcf4V3Fhptlp0QSxtY4VH9xefzqxvQAEuuCcDkc04HjjketGaWiiiiiiiiis2+1vTrEhZ7ld54CLyc+noPxrltV+Jul2RKRxSbwcEyghVPuRms1PifeylPK0P5CC3mmUbGHsTj8q2dL8dieINf2PldyYZQ4A7fWt238SaPcAFb2NCR0kyv86TWdKsvEViU8xGkTPlTxkNsPpx29RXmusaBJq+iajo08B/tHTh59sc5JIGCn4hcj1yKx7UywWfhnVpdyCSaI5OSCyyBTn0PQ/jW7damH1rWIVLRb3mg85OscZfMrD/gEeB7sKq6PoVz4q1AvbR+VpxILu/3Y1AGI19cYAx049a76K80PwvbeVbfvZjwfLALOe/PQD1rG1DxtetJ5VsqxsedqjcVXsWP8gOT+eMO58QajM7Lvup2YHOGIyD+gH+RnqGte3k7IZQ7YGFBB2r7ADr/AJ5qaDxVPp8wEbS/IcFCxIPJJH/1hj8a3tJ8etLOE1GBI426FOX+uzqR+H413EcqzRCSJgysMqe1SUUUUUUVHcTR28LzTNtRBkmvPvEnii6eX90whijO6PgxuR0+Yk/pXMS299LIWmvEa3bDMzciP3BHB6+n401I7WwYtHG9+u3AlRh8pxz8nUD/ADiqn/CR2ksnkx2li7gkPb3Ucgz9MtjtWr4b1T7ZMJP7J06KzX/WTLHImW7qgB5/LAq/NJoz3caW1texMR5a5lBGfQqVORz61FEbyyuBcWMgAjJ+4eTzwcd89MVrXHiqxOo2urRTxpeWv7jU7N0w3kk/fGe6nDY54qHWLGJdPvNDcgHTZU1GyKDiW3Zwx+uDkfgK5SzihvLm6+1TyrbTXBaYgYLRltwjT3Y4z7L712jQ69qNtBZ6Lpf9naag+USv5Ib0z/ER+Aqs/wAPtbmcs+tWkW/77RwsSg9BnsPw65qpd+AHtMzjVbe6YsW2TzOu9zx2yPQdKyRb2uh7/wC0tPiVpW27zl4yfZgSMe3X6V0Oi/8ACHXWGngVHYYDJ5gjPuPStq48EaddRM2n3skSuOMbZFH0zzj2zXM3/gXWNLjA00RXUHQrbja499rZB/Mmuj+HWoyyWs2nXMcqy27nh4wu3plSM5yPpXZ0UUUlLRXPeMrww6cLeLBllOSCxGFHUnHvXm9npr3kzPKieRGeRv2mQ59c5FQas0iTtHCUxjCxMC2PQA9fwrW0X4f6lqmyfVSNPiDZUKSZCPUKeV/4EePSuvTwp4e0Gya5+xQyzIABNdtuOT35GB+ArgrnUrKadoy7MFb5NkJ24+h4FTackl5OohAiijydzABcjoC2cAnIPWoNVu0sZW8wlQS2HglR/fIwc8Y5HNRCI6lDFJdgyuY8E7AHdPQ5HI6cMMjtUstxBplvBKkl1NHbpJDCswbfGjDDLuOMpg9Ki0/WjYeXe2cfliQFhI0W8oFwpHH3eR1HPqa0H8a60sgeO4e4iY43RxM4z6Zzj86s6n4u1G+0+G2GUZn/AHhCbGkHZeCcDJ5PtVi007ULmP7QkDzgD5vKKkj6DOearXErhzaXKJGAuWiuhs4x12tjP5VjS6fBb5n06R5hxujO4Kpx0TJGfXGPpXQeHfE505kiuVfyScMUGSSOxGeD68V6PY3cN9bJcW53Rv8AdNOW3hWd7hYkEzgB3A5YDpmpqKKKSlornvF2mfb7aORrhIYoclgzld+f4c159fajJaRQ2WnJJkv5ce6MbmJPOFPJ5PpXdeFfCyaYkd9qe2bUyM7jysBx0X39T/SptZ8WWenqVhHnS/wjopGM5B7iuA1n4hazfTJZ6VCjSSHaYo49xJ9jz09eMfhzJaR3cRZr+/juLxl+ZIiAkPQ/KBjPXr9RUWm6i+s6pPY3MP2pIkLupcxrwRyecY/GlvbUNIsUQtUVQd4iBPJPCgj8uvQVSmtJYpRtkddp+6JCuB7FeR9eR0pPFkTW8lnZZuWjksjMwmy8gL7lIyACQCB2rpPhno0V/wCGr6DUE/eLeMUfGChZEJx+JP51zXijRNQ8PzzyWrNEAzEFBkOD3PqOT1/u1mWl2lzA3mwBLtWO9Nz9B1YEA/8A1sitay12a0QRRLIkqjcJ433gfUEfTqBXXaX4jtdXKafr1iZxJ8glktzwfc9vqMU/WfCclpHJPYPPdW6/N5QbMq/Q/wAYA98/WuZltAtsZrc25ZeXijx+99jzwfervhTxHaWt7vgcRwt/rojKcdeuMYBH1r1ON1kjWRGDKwBBHcGnUUUUUUVzXje7FvYxIFBZnLgnHG0fp16nisfwDovmTTa5fDOHZbct7Z3Of1A/E+lV/Fvid7ydrSwZfsy/fk34D+v1rlbDTb7X2kcE2+mwsVe567m7BFP3m/T1p6w2ejPcRWsUyuzASzPJmV/XJ7D2GKpX1xttore2kklurg/ut38GOTkg5wOSa19FtItNsLgF/nljG+Ricscg8enHQD+dOimT7Qo8tmiP3t3U49u3+ea07KyXVNQhtw3U5beMkr3B9/fvn89T4laZGljFrSoXms0FvsBwSruoBB9QT+prQ+HEkM/heOaJNjvNIZhnPzg4/kBWxrOmRanatG6r5gHyMex9/avKNV0EW85UB7eZSDnGSrjI3L7YxWTMzYifbtmB/fBFwCcZVwOmG56Dggj3q7LLCiJcw2kTSy/I+AASQM5HBOe2M10mh+JdT0944Gjha3yPlllCYz6Vv63ppubVtX0MKl0QHngGCJvrg4D+/fv7cHO7xXJvozIsco/eOpZo0P8AeAXkZPBr0DwNq7Xdq1ncSK0sSgpzyV+nsf5iuqoooooorn/GejzaxpYhtFQz71GSOdpOCc+2c/hVLxXfwaTpsWj2iAAw7Nq8bUAwo46ZP8jXF6HpDeJ7sW0Y8rTrY7rqdVxu/wBlT3Jx/X0rb1rVUtWjttNtVW1tgYoI4ycg8jPAOOe5rlLk3ESvc3cpJ2kkMzDt7j2qno1vI1w9/PkF1GxDg/JwR+Pc+3Fd1pGkNqOlXU7AgxqfJA/j9Dn6g1hf8tVlAAVVZdgHbv8A4fnXZ+CNNZFkvpTnqkQI5AzzTviiwj8CasxzwiYx1zvXFQfCog+FQRwfPYkHqMhevviuxrL1nSo75VlWNWlXgg8b1OMjPr6V5V4q0cwRiSFCJYGKEbRu25HHscEVW0vT5GRYo33xgiRSBnABzweePzHpikubWa0l/c+UImBGySNWUN65PYg/n9a2vCmsahpuooi20bxSHDx277wVz95Rngj0xWp418PW8Ik1ixQizuAWu1RygRj/AMtMDsejD1wfWsnwZePpHiSC2vJXAlBVWfIDKfu5JGN2SB/+uvW+9LRRRRRSEgAliAAMknsK8Z1Z7zxh4ka102Rojdsdj7clIV43ey45565rtdaFv4d0ODSdNmEaqp81iRlhxksfU1w80cly8LxFvIUsw3ZK8EjkHj8/asvVf3zx2sbmQbsyllAGz2x6nj8K6fQ9PkvWj8lcmNlZgOMjP1z9fSvU4IYreJYoUVI16KOlcyngq2W6Mn2uYxeYWERA4U/w5+veumghjt4UihQJGgwqjsK4v4vXRi8Lx2aqWa9uo4wB6D5j/IVY+F8PkeHpoxu2rdyKNw5OMA/rXX0Vk65okWppvXCzquAT0fkEBvyqt4Z8LWWhWsCIDJLGmCzHIBI5x7dawvG+gRQiC5tYh5LSbXQDhcrjP0NcBDtQ/vLncAQrEoAoPbkqBkfWvU/BV8dR0yW1vGM+1cEyEnehyMfTj1NcxqelppGrw2VxbieFH821cry0YPTI6leh9eDXpyEMoI4yM49KdRRRRRWfr0ixaNeyMQAsD5z9K5z4aaVHBpT6uVPnagdyFhyIh90fj1P1HpUHijS9S1XxGsMVsBAVA83naV75NZPiCCKxnNrFIBHExyxPDt1JPPr2+lYej2C3paUFpXmkyFznOOBjivUPDOjtpdufNx5jgd87fb/PvW3S0leZfFe6Ztc0axEcjqI2lwgzliwAB/BTXY+CoxH4ctj5ZjMjPIyn1LHNblFFFRXVtFd27wTjMbjBx+deN6hby6PJLFcqMwTPu8xMh1yeMd88EV03w6ubf7Tizi2iVOdjEoeeo7j6V1nibSTq2nBYsi5hcSwkHaSe657AjI/KtSBGSFEdtxUAbsYzUlFFFJS1HPCs8EkMgykilWHqDRbwx28EcEKhI41CIoHAAGAKfXmPjK0v4dQnISby5D8rpGCCC309/rXQeDdGkhk+3XC4HlqIwccnHUfSuuopaSvI/iTIj+PIQ7LiCwQ4Y8Z3O1eleG7YWnh/ToAMbbdCRjGCRk8fjWlRRRRXPeMNFbUbLzrRFN5Cwdf9oA5IPr9K5f4cWiwaw8kYGwxOAvRlAYDn1HTGRXpVFFFFFFFFFFRTwRXEZjnjSRD1VxkU8AKAAAAOwpRnvS0UlePeNgbj4gXy73AW2jQhQDn5Cf8A2avXokEcSRgYCKFH4DFPJoooooqKOCCOR5I4kV24ZgoBNTUUUUlLRRRSUUCg0UUUV4v4qnli+Iuq/u28sCIl8cAbUFez9elJ7GnUUUUUUUtFFFFFFFFJS0hoooorxf4gXfk+NdVhjVTJJDCFOzJB2DP6V7HA26GJvVAf0qSloooFLSUnel70UtFFFFFJR3paSiiikz614l8R4ZB48vf3CsjwwsXztO0rgjPpxXsunHOnWh9YU/8AQRVjFLRRRRRRiiiloooopKKKKKKKKTOK8a+LFsx8bWciHPm2Kl1BA4Vz1z1/+tXq2gOZND09yDzbp1+gq+e1LRRRRQKKKBS0UUUhopaKSlpKRQQME59zQaMV5F8UHj/4TS2VjkjTwNmOoLsfxr0rwzkeHtNyCD9mj4PUcVpACnUUUUUUUUtJS0UUhooNFApaSiiivF/iXGLjx8xdZHEFpEFVAMc7uufcivV/DwI0KwBBB8hcg8dq0M5FLRRRRQKKKBS0UlFFFFFFFFFFJXhXxIuJW+I1ysEUUrLDEgMqlgp254x9c17LoG4aFp+8kt9mjyT67RWhS0UUUUUtIwyO/XsaKKX8cUgpaKSiikY4BPJx6UA5APrS0UUhrwnxhcIfHuryKUIEyoWZ8BSqAfzr2nQyG0WwKkEG2jIx0+6Ku5paKKKKKKWkopaSiiig0UUUUUUd6+aLyO6vvFN9dPE+y5upX37dwADnqcdsV9B+GJfO8O6a/HNsnI78Vp0tFFFFFLSUUtFJRRRRRRRRRRUF5MLaznnf7sUbOfwBP9K+efDUjMBK5QeYSwJKDqe5z/P2r27wHJ5nhLTiGB2qy8HI4dh17/Wt+ig0UUUdqKKKKBRijNFFFFFFFFFZviSGa58P6lBarunltpERfUkYxXjPh/ShazCG4tWimUggSKFJIGDkct1HXFereBEuYtDMN3GUMczhDhvmU4ORnnqSOfSuioooooooxRS0lFFFFFFFFFFFFFNKqTkqpI6EinUUUUUUUCihjgEgZPpQKKKKKKKKKKKKKKKKKKKKKKKKKKKKKWkoooopaKKTFLSUUtFJRRRS0UUUUlLX/9k="><div class="brand">سَمْت <span>· أدب التعامل بالسنة</span></div><h2>'+dt("ar",{weekday:"long"})+'</h2><div class="s" style="color:#aab2d6">آداب وأساليب التعامل</div><div class="dates"><span>'+o+'</span><span>'+g+'</span></div></div>'+
+'<button class="pill" onclick="go(\'lib\')"><b>أدب اليوم · '+d.a+'</b><div>'+d.t+'</div><div class="s">'+d.s+'</div></button>'+
+'<button class="pill" onclick="go(\'game\')"><b>لحظة توقف · جاهزة</b><div class="s">جرّب موقفًا جديدًا وتدرّب على ردة فعلك</div></button>'+
+'<div class="tiles">'+T.map(function(x){return'<button class="tile" onclick="go(\''+x[2]+'\',\''+x[3]+'\')"><span class="ic">'+x[0]+'</span>'+x[1]+'</button>'}).join("")+'</div>'}
+function go(v,a){view=v;arg=a||"";document.getElementById("back").hidden=(v=="home");window.scrollTo(0,0);
+if(v=="home")return home();if(v=="game")return startGame();if(v=="cur")return showCur();if(v=="quiz")return startQuiz();
+var n={lib:"المكتبة",fav:"المفضلة",prog:"تقدمي",ctx:arg}[v],h='<h2>'+n+'</h2>';
+if(v=="lib")app.innerHTML=h+list(function(){return 1});
+if(v=="ctx")app.innerHTML=h+list(function(x){return x.c==arg});
+if(v=="fav")app.innerHTML=h+list(function(x,i){return P.f.indexOf(i)>-1});
+if(v=="prog")app.innerHTML=h+'<div class="card">عدد الجولات: <b>'+P.g+'</b><br>أفضل صحة للعلاقات: <b>'+P.b+'%</b><br>الأحاديث المفضلة: <b>'+P.f.length+'</b></div>'}
+H.forEach(function(h){if(h.c=="الجامعة")h.c="المدرسة والجامعة"});
+H.push(
+{t:"«رحم الله رجلًا سمحًا إذا باع، وإذا اشترى، وإذا اقتضى»",s:"رواه البخاري",c:"السوق",a:"السماحة في البيع والشراء"},
+{t:"«البيّعان بالخيار ما لم يتفرقا، فإن صدقا وبيّنا بورك لهما في بيعهما»",s:"متفق عليه",c:"السوق",a:"الصدق والبيان في المعاملة"},
+{t:"«من غشّنا فليس منا»",s:"رواه مسلم",c:"السوق",a:"ترك الغش"},
+{t:"«أعطوا الأجير أجره قبل أن يجفّ عرقه»",s:"رواه ابن ماجه وصححه الألباني",c:"العمل",a:"أداء الحقوق لأصحابها"},
+{t:"«كلكم راعٍ وكلكم مسؤول عن رعيته»",s:"متفق عليه",c:"العمل",a:"تحمّل المسؤولية"},
+{t:"«لا ضرر ولا ضرار»",s:"رواه ابن ماجه وصححه الألباني",c:"المرافق العامة",a:"عدم الإضرار بالآخرين"},
+{t:"«اتقوا اللاعنين: الذي يتخلّى في طريق الناس أو في ظلّهم»",s:"رواه مسلم",c:"المرافق العامة",a:"نظافة أماكن الناس"},
+{t:"«وتُميط الأذى عن الطريق صدقة»",s:"متفق عليه",c:"المرافق العامة",a:"إماطة الأذى"},
+{t:"«فأعطوا الطريق حقّه: غضّ البصر، وكفّ الأذى، ورد السلام…»",s:"متفق عليه",c:"الطريق",a:"حق الطريق"},
+{t:"«إذا أُقيمت الصلاة فلا تأتوها تسعون، وأتوها تمشون وعليكم السكينة»",s:"متفق عليه",c:"المسجد",a:"السكينة والوقار"},
+{t:"«إذا دخل أحدكم المسجد فلا يجلس حتى يصلي ركعتين»",s:"متفق عليه",c:"المسجد",a:"أدب دخول المسجد"},
+{t:"«إذا خرج ثلاثة في سفر فليؤمّروا أحدهم»",s:"رواه أبو داود وصححه الألباني",c:"المطار",a:"التنظيم في السفر الجماعي"},
+{t:"«ومن كان في حاجة أخيه كان الله في حاجته»",s:"متفق عليه",c:"المطار",a:"عون المسافر وقضاء حاجة الناس"}
+);
+var _h=home;
+home=function(){_h();
+var F=[["⏸️","لحظة توقف","game",""],["📖","المكتبة","lib",""],["♥","المفضلة","fav",""],["📊","تقدمي","prog",""]];
+var C=[["🏠","البيت"],["🛒","السوق"],["🏛️","المرافق العامة"],["💼","العمل"],["🎓","المدرسة والجامعة"],["🕌","المسجد"],["✈️","المطار"],["🚶","الطريق"],["🏘️","الجيران"],["👪","الأقارب"]];
+C.forEach(function(x){F.push([x[0],x[1],"ctx",x[1]])});F.splice(4,0,["\u2753","اختبر نفسك","quiz",""]);
+var t=document.querySelector(".tiles");t.innerHTML="";
+F.forEach(function(x){var b=document.createElement("button");b.className="tile";b.innerHTML='<span class="ic">'+x[0]+'</span>'+x[1];b.onclick=function(){go(x[2],x[3])};t.appendChild(b)})};
+var QB=[
+{s:"سخر منك زميلك أمام الجميع، فغضبت وهممت بالرد بقسوة.",h:2,x:[1,12,0]},
+{s:"اتصلت بصديق فلم يرد، وبدأت الظنون تدور في رأسك أنه تجاهلك عمدًا.",h:11,x:[10,6]},
+{s:"طبخت طعامًا كثيرًا وجارتك امرأة مسنّة تعيش وحدها.",h:26,x:[25,15]},
+{s:"سمعت الإقامة وأنت متأخر عن المسجد وأنت تمشي إليه.",h:38,x:[39,0,12]},
+{s:"بعت سلعة فيها عيب خفي، ولم يسألك المشتري عنه.",h:30,x:[31,29]},
+{s:"موظف أنهى عمله وحان موعد راتبه، وأنت المسؤول عن صرفه.",h:32,x:[33]},
+{s:"وجدت حجرًا كبيرًا في وسط الطريق قد يعثر به المارة.",h:36,x:[34,35,37]},
+{s:"أنت جالس مع صديقين، ويريد أحدهما أن يسارّك بكلام خاص أمام الثالث.",h:22,x:[6,2]},
+{s:"في رحلة مع أصدقائك بدأ الخلاف على من يقرر المسار والجدول.",h:40,x:[33]},
+{s:"رأيت مسافرًا كبير السن لا يعرف كيف يستخدم جهاز تسجيل الحضور في المطار.",h:41,x:[24,9,10]},
+{s:"قريب قطعك ولم يتصل بك منذ سنة، وهو أمامك الآن.",h:28,x:[27]},
+{s:"لاحظت خطأً متكررًا عند زميلك وتريد مساعدته.",h:24,x:[41]},
+{s:"ساعدك زميل في مذاكرة مادة صعبة وأنت ممتن له.",h:21,x:[17,16,8]},
+{s:"رأيت شخصًا يرمي مخلفاته تحت ظل شجرة يجلس تحتها الناس.",h:35,x:[34,36,37]},
+{s:"أخوك الصغير يبكي لأنه فقد لعبته المفضلة.",h:13,x:[14,15,12,0]},
+{s:"بدأ الحديث في المجلس ينحدر إلى الغيبة والتناول من الغائبين.",h:6,x:[5,19,3,8,2]}
+];
+var Q=[],qi=0,qs=0;
+function startQuiz(){Q=sh(QB).slice(0,8);qi=0;qs=0;app.innerHTML='<h2>اختبر نفسك</h2><div class="card"><p>ثمانية أسئلة: أحيانًا يُعرض عليك موقف فتختار الحديث المناسب، وأحيانًا يُعرض حديث فتختار الموقف المناسب.</p><p class="small">أفضل نتيجة: '+(P.q||0)+' من 8</p><button class="btn" onclick="qnext()">ابدأ</button></div>'}
+function qnext(){if(qi>=Q.length)return qend();var it=Q[qi],m=Math.random()<.5?0:1;
+var pool=QB.filter(function(b){return b!==it&&it.x.indexOf(b.h)<0&&b.x.indexOf(it.h)<0}),d=sh(pool).slice(0,3),q,o;
+if(m==0){q='<span class="chip">من الموقف إلى الحديث</span><p>'+it.s+'</p><p>ما الحديث الأنسب لهذا الموقف؟</p>';o=[{t:H[it.h].t,ok:1}].concat(d.map(function(b){return{t:H[b.h].t,ok:0}}))}
+else{q='<span class="chip">من الحديث إلى الموقف</span><div class="hadith">'+H[it.h].t+'</div><p>أي موقف يطبّق هذا الحديث؟</p>';o=[{t:it.s,ok:1}].concat(d.map(function(b){return{t:b.s,ok:0}}))}
+app.innerHTML='<div class="card"><span class="small">السؤال '+(qi+1)+' من '+Q.length+'</span><br>'+q+'<div id="qo"></div></div>';
+var box=document.getElementById("qo");sh(o).forEach(function(x){var b=document.createElement("button");b.className="opt";b.textContent=x.t;b.onclick=function(){qans(x.ok,it)};box.appendChild(b)})}
+function qans(ok,it){if(ok)qs++;var h=H[it.h];app.innerHTML='<div class="card"><h3 class="'+(ok?"good":"bad")+'">'+(ok?"إجابة صحيحة":"ليست الإجابة المناسبة")+'</h3><p>'+it.s+'</p><div class="hadith"><div>'+h.t+'</div><div class="small">'+h.s+'</div></div><p class="small">الأدب: '+h.a+'</p><button class="btn" onclick="qi++;qnext()">'+(qi<Q.length-1?"التالي":"النتيجة")+'</button></div>'}
+function qend(){P.q=Math.max(P.q||0,qs);sv(P);app.innerHTML='<div class="card"><h2>نتيجتك: '+qs+' من '+Q.length+'</h2><p>'+(qs>=7?"ممتاز، ربطك بين المواقف والأحاديث قوي.":qs>=5?"جيد، راجع الأحاديث التي أخطأت فيها في المكتبة.":"ابدأ بمراجعة المكتبة ثم أعد الاختبار.")+'</p><button class="btn" onclick="startQuiz()">اختبار جديد</button></div>'}
+var qa=0,qb=0,qw=0,tr=0;
+var _sq=startQuiz;startQuiz=function(){_sq();qa=0;qb=0;qw=0};
+function tally(){var n=qa+qb+qw;return '<div class="small">✓ '+(qa+qb)+' صحيحة · ✗ '+qw+' خاطئة'+(n?' · '+Math.round((qa+qb)*100/n)+'%':'')+'</div>'}
+qnext=function(){if(qi>=Q.length)return qend();tr=0;var it=Q[qi],m=Math.random()<.5?0:1;
+var pool=QB.filter(function(b){return b!==it&&it.x.indexOf(b.h)<0&&b.x.indexOf(it.h)<0}),d=sh(pool).slice(0,3),q,o;
+if(m==0){q='<span class="chip">من الموقف إلى الحديث</span><p>'+it.s+'</p><p>ما الحديث الأنسب لهذا الموقف؟</p>';o=[{t:H[it.h].t,ok:1}].concat(d.map(function(b){return{t:H[b.h].t,ok:0}}))}
+else{q='<span class="chip">من الحديث إلى الموقف</span><div class="hadith">'+H[it.h].t+'</div><p>أي موقف يطبّق هذا الحديث؟</p>';o=[{t:it.s,ok:1}].concat(d.map(function(b){return{t:b.s,ok:0}}))}
+app.innerHTML='<div class="card">'+tally()+'<span class="small">السؤال '+(qi+1)+' من '+Q.length+'</span><br>'+q+'<div id="qm"></div><div id="qo"></div></div>';
+var box=document.getElementById("qo");sh(o).forEach(function(x){var b=document.createElement("button");b.className="opt";b.textContent=x.t;b.onclick=function(){
+if(x.ok){if(tr==0)qa++;else qb++;return qdone(true,it,tr)}
+tr++;
+if(o.length>3&&tr==1){b.disabled=true;b.style.borderColor="var(--bad)";b.style.opacity=".5";document.getElementById("qm").innerHTML='<p class="bad">ليست الإجابة المناسبة. لديك محاولة أخيرة.</p>';return}
+qw++;qdone(false,it,tr)};box.appendChild(b)})};
+function qdone(ok,it,t){var h=H[it.h];app.innerHTML='<div class="card">'+tally()+'<h3 class="'+(ok?"good":"bad")+'">'+(ok?(t==0?"إجابة صحيحة من المحاولة الأولى":"صحيحة بعد المحاولة الثانية"):"الإجابة غير صحيحة")+'</h3><p>'+it.s+'</p><div class="hadith"><div>'+h.t+'</div><div class="small">'+h.s+'</div></div><p class="small">الأدب: '+h.a+'</p><button class="btn" onclick="qi++;qnext()">'+(qi<Q.length-1?"التالي":"النتيجة")+'</button></div>'}
+qend=function(){var c=qa+qb,n=Q.length,p=Math.round(c*100/n);P.q=Math.max(P.q||0,c);sv(P);
+app.innerHTML='<div class="card"><h2>نتيجتك: '+c+' من '+n+' ('+p+'%)</h2><div class="meter"><i style="width:'+p+'%"></i></div><p>الصحيحة : الخاطئة = <b>'+c+' : '+qw+'</b></p><ul><li>صحيحة من المحاولة الأولى: '+qa+'</li><li>صحيحة بعد المحاولة الثانية: '+qb+'</li><li>خاطئة: '+qw+'</li></ul><p>'+(p>=85?"ممتاز، ربطك بين المواقف والأحاديث قوي.":p>=60?"جيد، راجع الأحاديث التي أخطأت فيها في المكتبة.":"ابدأ بمراجعة المكتبة ثم أعد الاختبار.")+'</p><button class="btn" onclick="startQuiz()">اختبار جديد</button></div>'};
+var sx=0,sy=0;
+document.addEventListener("touchstart",function(e){var t=e.changedTouches[0];sx=t.clientX;sy=t.clientY},{passive:true});
+document.addEventListener("touchend",function(e){var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(view!="home"&&Math.abs(dx)>90&&Math.abs(dy)<60)go("home")},{passive:true});
+S.push(
+{place:`في الجامعة`,trait:`طبع الزميل: ماهر تقنيًا حاد عند النقاش (مثال المحاضرة 1)`,text:`بقي على تسليم مشروعكم 48 ساعة. سالم بارع تقنيًا لكنه حاد الطبع، وبدأ يقاطع زملاءه ويضغط للحسم فورًا. ومعك محمد الهادئ المدقق، ويوسف المنظم للمواعيد.`,h:{t:`«إن الله يحب الرفق في الأمر كله»`,s:`متفق عليه`},o:[
+{t:`أقول له أمام الجميع: «أنت تفسد الفريق دائمًا بحدّتك!»`,k:`bad`,f:`حكمتَ عليه من طبعه، وهذا ينافي ضابط «عدم الحكم على الشخص من أول موقف». وهي أيضًا نصيحة علنية، وهي مما يكرهه الناس.`},
+{t:`أنتظر استراحة قصيرة ثم أقول: «نثق في خبرتك التقنية، كيف ترى الحل الأفضل لهذه الجزئية؟»`,k:`best`,f:`طبّقتَ قاعدة المساق: المعدن (استخرجتَ قوته التقنية)، والفقه (وجّهته برفق لا بتوبيخ)، والظرف (اخترتَ وقتًا هادئًا لأن حدّته تظهر مع ضغط التسليم).`},
+{t:`أترك الأمر لسالم ليقرر وحده كي لا أدخل في خلاف`,k:`mid`,f:`تجنبتَ الخلاف، لكنك أضعتَ فرصة الاستفادة من هدوء محمد وتنظيم يوسف. المطلوب توزيع الأدوار بلطف.`}]},
+{place:`في السوق`,trait:`موقف أمانة: البائع أخطأ لصالحك`,text:`اشتريتَ حاجة من محل، وبعد الخروج اكتشفتَ أن البائع أعطاك باقيًا أكثر من حقك، ولا أحد يعلم بذلك.`,h:{t:`«البيّعان بالخيار ما لم يتفرقا، فإن صدقا وبيّنا بورك لهما في بيعهما»`,s:`متفق عليه`},o:[
+{t:`أحتفظ بالمبلغ فهو خطأ منه`,k:`bad`,f:`الصدق هو الضابط الأول في التعامل، وأخذ ما ليس لك خيانة للأمانة حتى لو لم يرك أحد.`},
+{t:`أرجع إليه وأعيد المبلغ بلطف وأقول: «أعطيتني زيادة بالخطأ»`,k:`best`,f:`جمعتَ الصدق والأمانة وحسن القول، وكسبتَ ثقة البائع.`},
+{t:`أنوي إرجاعه لاحقًا إذا مررتُ بالمحل`,k:`mid`,f:`نيتك حسنة، لكن التأجيل قد ينسيك، وقد يُحرج البائع حين يحاسب صندوقه. الأفضل المبادرة فورًا.`}]}
+);
+var CUR=[
+[`المحاضرة 1: مقدمة فن التعامل وأصل اختلاف الناس`,[`الناس يختلفون في طبائعهم كما تختلف التربة والمعادن، وهذا من خلق الله وتقديره.`,`القاعدة: التعامل = سجيّة (معدن) + فقه وتعليم + ظرف (سياق).`,`المعدن: ابحث عن القوة الكامنة. الفقه: صحّح السلوك بالعلم والرفق والعدل. الظرف: اضبط التوقيت والنبرة وقنوات التواصل.`,`القرار الحاسم: ما يرفع المصلحة ويقلل المفسدة ويراعي طبائع الأفراد.`]],
+[`المحاضرة 2: أهمية معرفة فن التعامل وأثره`,[`دوافع حسن التعامل: التقرب إلى الله، وطلب صفة الخيرية، وقيام المعايش واستقرار الحياة، وطمأنينة القلب.`,`أثره على المجتمع: حصول الأمن، وقيام الاقتصاد، والترابط الاجتماعي، والبذل والإيثار.`]],
+[`ضوابط فن التعامل (سبعة)`,[`الصدق مع الجميع.`,`عدم الحكم على الشخص من أول موقف.`,`حسن الظن بغير تهمة.`,`القول الحسن.`,`احتمال الأذى الشخصي.`,`اجتناب أسباب الخلاف.`,`الرفق.`]],
+[`المحاضرة 4: قواعد كسب قلوب الناس`,[`سبعة أمور يكرهها الناس: النصيحة العلنية، والأسلوب المباشر في النقد أو الأمر، والتركيز على السلبيات وتتبع الزلات، والاستعلاء، والتسرع في التوبيخ، والتمادي في الخطأ، ونسبة الفضل للنفس ولوم الآخرين.`,`أمور يحبها الناس: إظهار الاهتمام ومراعاتهم ونفعهم، والإصغاء الحقيقي واحترام الرأي، وترك الجدال المذموم، والاحترام والتقدير، والشكر والتشجيع، وتصحيح الأخطاء دون جرح، والنداء بأحب الأسماء، وتجنب الغضب.`]],
+[`فن التعامل في البيت`,[`القدوة الحسنة.`,`الصبر على أفراد الأسرة حال الزلل.`,`المحافظة على الهدي النبوي في أمر الأهل.`,`علاج الأخطاء بالطرق الشرعية.`,`احتواء الخلافات: النظر إلى الأسباب لا الآثار، والحل السريع، وعدم إخراج المشكلات من محيط البيت.`]],
+[`الاجتماع والخلطة وضوابطها`,[`اختلف العلماء في أفضلية العزلة والمخالطة، ولكل أدلته.`,`ضوابط الخلطة: حفظ الوقت، والاستفادة النافعة، وألا تُبعد عن العزلة الواجبة، وأن تكون بمقدار نافع دون استرسال.`]],
+[`فن التعامل في الأماكن العامة`,[`آداب الطريق: غض البصر، وكف الأذى، ورد السلام، والأمر بالمعروف والنهي عن المنكر، ونظافة الطريق، والقصد في المشي، واغتنام الوقت.`,`آداب السوق: الدعاء المأثور، وعدم الذهاب إلا لحاجة، وإفشاء السلام، والمحافظة على الصلاة، وترك كثرة الحلف، وآداب التخاطب.`]],
+[`فن التعامل في مقر الوظيفة`,[`الأسس: مراقبة الله وإتقان العمل، والقوة والأمانة، والنزاهة، والأخوة وكف الأذى.`,`علاج المشكلات: تحديد المشكلة ونوع الشخص، والاختيار بين المواجهة والتجاهل، ووضع النفس مكانه، والإيجابية، والاتزان، واللباقة، وترك الأسلوب الهجومي، والانسحاب عند الضرورة.`]],
+[`التعامل مع شرائح المجتمع`,[`العلماء، وولاة الأمر، والضعفاء والفقراء، والمرأة، والأطفال، والمخالف. لكل شريحة حقوق وواجبات وآداب خاصة.`]]
+];
+function showCur(){app.innerHTML='<h2>منهج المساق</h2><p class="small">ملخص لما ورد في محاضرات المساق، ومنه بُنيت المواقف والاختبار.</p>'+CUR.map(function(c){return'<details class="card"><summary><b>'+c[0]+'</b></summary><ul>'+c[1].map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul></details>'}).join('')}
+var _h2=home;home=function(){_h2();var t=document.querySelector('.tiles');
+t.insertAdjacentHTML('beforebegin','<div class="pill" style="cursor:default"><b>قاعدة المساق</b><div>التعامل = معدن + فقه + ظرف</div><div class="s">استخرج أفضل ما في طبع الشخص، وصحّح بالعلم والرفق، وراعِ الوقت والمكان.</div></div>');
+var b=document.createElement('button');b.className='tile';b.innerHTML='<span class="ic">📚</span>منهج المساق';b.onclick=function(){go('cur')};t.insertBefore(b,t.children[2])};
+go('home');
+</script>
+</body>
+</html>
